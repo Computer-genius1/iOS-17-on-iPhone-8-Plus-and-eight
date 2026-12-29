@@ -1,0 +1,7 @@
+This project is licensed under the GNU General Public License, version 2 or
+(at your option) any later version (SPDX-License-Identifier: GPL-2.0-or-later),
+to match the upstream legacy-iOS projects it derives from.
+
+Full license text: https://www.gnu.org/licenses/gpl-2.0.html
+A complete copy of the GPL-2.0 text should be committed here before any code
+that derives from a GPL upstream is added.
