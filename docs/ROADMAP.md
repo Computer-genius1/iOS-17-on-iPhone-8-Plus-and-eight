@@ -5,8 +5,8 @@ Ordered so the risky, device-touching work comes LAST, after the open question i
 ## Phase 0 — groundwork (no device) ← we are here
 - [x] Honest requirements + feasibility map (`docs/REQUIREMENTS.md`)
 - [x] Precise statement of the kernel problem (`docs/KERNEL_PROBLEM.md`)
-- [ ] Tooling to decrypt/analyze the T8015 16.7.x and A10 17.x kernelcaches (offline)
-- [ ] 16→17 arm64 kernel/userland ABI delta catalogue
+- [x] Tooling to fetch/analyze the T8015 16.7.x and A10 17.x kernelcaches (offline) — `tools/`
+- [x] 16→17 arm64 kernel KPI delta (docs/KPI_DELTA.md) — ~205 added / 22 removed symbols
 - [ ] Go/no-go on kernel approach A (forward-port) vs B (cross-SoC retarget)
 
 ## Phase 1 — the feasible pieces (buildable, still no flashing)
