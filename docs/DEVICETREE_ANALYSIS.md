@@ -28,4 +28,7 @@ the iPhone 7 port injects, and confirms device-tree synthesis is **low/medium di
 2. Inject the 16 properties above, sourcing values from the iPad 7 iOS 17 tree where device-neutral.
 3. Keep iPhone-8-specific nodes (cameras H10, Touch ID, no Pearl/FaceID) untouched.
 
-Full list: docs/data/dt_iOS17_new_props.txt. Static analysis; nothing tested on hardware.
+Values and a copy-vs-regenerate classification: docs/data/dt_iOS17_new_prop_values.md.
+**Caution:** 4 of the 16 (`device-tree-tag`, `chrome-identifier`, `interrupt-masked`,
+`interrupt-masked-b`) are device/SoC/form-factor-specific and must be regenerated for T8015/iPhone 8,
+not copied from the iPad. Static analysis; nothing tested on hardware.
