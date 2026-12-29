@@ -48,3 +48,18 @@ static analysis. Contributions that overstate results will be rejected.
 
 ## License
 GPL-2.0-or-later, to match the upstream legacy-iOS projects this derives from.
+
+
+## Documents (analysis so far — all offline, nothing hardware-tested)
+- [`docs/ASSESSMENT.md`](docs/ASSESSMENT.md) — integrated verdict + ranked risks (start here)
+- [`docs/REQUIREMENTS.md`](docs/REQUIREMENTS.md) — the 5 pieces vs the iPhone 7 (A10) method
+- [`docs/KERNEL_PROBLEM.md`](docs/KERNEL_PROBLEM.md) — why A11 has no donor; Approach A vs B
+- [`docs/KERNEL_ANALYSIS.md`](docs/KERNEL_ANALYSIS.md) — real kernel versions/arch/SoC
+- [`docs/KPI_DELTA.md`](docs/KPI_DELTA.md) — Darwin 22→23 symbol diff (~205 added)
+- [`docs/PORT_CHECKLIST.md`](docs/PORT_CHECKLIST.md) — the T8010→T8015 driver swap list
+- [`docs/DEVICETREE_ANALYSIS.md`](docs/DEVICETREE_ANALYSIS.md) — the 16 iOS-17-new DT properties
+- [`docs/BOOT_TRUST_ANALYSIS.md`](docs/BOOT_TRUST_ANALYSIS.md) — risk #1 (CTRR/PPL/exclaves)
+- [`docs/USERLAND.md`](docs/USERLAND.md) — the arm64 userland donor
+- [`docs/FIRST_EXPERIMENT.md`](docs/FIRST_EXPERIMENT.md) — the RAM-first on-device test plan
+- [`docs/ROADMAP.md`](docs/ROADMAP.md) — phased plan, device work ordered last
+- [`tools/`](tools) — reproduce the analysis; [`macos/a11boot/`](macos/a11boot) — boot harness (guarded)
