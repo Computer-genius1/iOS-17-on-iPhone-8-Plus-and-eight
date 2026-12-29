@@ -12,7 +12,7 @@ Ordered so the risky, device-touching work comes LAST, after the open question i
 ## Phase 1 — the feasible pieces (buildable, still no flashing)
 - [ ] A11 checkm8 → pongoOS → KPF boot plumbing (references: gaster/openra1n, checkra1n-kpf)
 - [ ] iPadOS 17 arm64 userland staging (donor extraction, offline)
-- [ ] Device-tree synthesis: iPhone 8 iOS 16 tree + reverse-engineered iOS 17 properties
+- [x] Device-tree iOS 17-new property set identified (docs/DEVICETREE_ANALYSIS.md) — 16 props
 - [ ] SEP-less configuration (accept: no Touch ID / passcode / Apple Pay), as the 6s port does
 
 ## Phase 2 — only if Phase 0 says the kernel is achievable

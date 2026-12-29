@@ -1,0 +1,16 @@
+app-macho-architecture
+bcd-usb-version
+chrome-identifier
+cl4-entropy
+device-tree-tag
+e-apfs
+framebuffer-identifier
+host-os-information
+interrupt-masked
+interrupt-masked-b
+interrupt-masked-debug-mode
+panic-trace-mode
+partition-style
+sched-preemption-disable-mode
+trm-enabled
+trm-profile
