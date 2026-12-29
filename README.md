@@ -28,6 +28,13 @@ Four of the five pieces needed are feasible; the **kernelcache** is an open rese
 
 See [`docs/REQUIREMENTS.md`](docs/REQUIREMENTS.md) and [`docs/KERNEL_PROBLEM.md`](docs/KERNEL_PROBLEM.md).
 
+**Update (analysis done):** the real kernels have now been pulled and compared — see
+[`docs/ASSESSMENT.md`](docs/ASSESSMENT.md), [`docs/KERNEL_ANALYSIS.md`](docs/KERNEL_ANALYSIS.md),
+[`docs/KPI_DELTA.md`](docs/KPI_DELTA.md), [`docs/PORT_CHECKLIST.md`](docs/PORT_CHECKLIST.md),
+[`docs/DEVICETREE_ANALYSIS.md`](docs/DEVICETREE_ANALYSIS.md). Short version: not disproven, more
+tractable than it looked via retargeting the A10 iOS 17 kernel to T8015; the open gate is whether
+an iOS 17 kernel can be checkm8/pongoOS-booted on A11 at all. Still nothing tested on hardware.
+
 ## Honesty policy
 This project will always state plainly what has been **tested on real hardware** versus only
 reasoned about on paper. As of now: **nothing has been tested on hardware.** Every claim here is
